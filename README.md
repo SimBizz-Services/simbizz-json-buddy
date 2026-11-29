@@ -47,6 +47,7 @@ simbizz-json-buddy/
 ├── index.html
 ├── README.md
 ├── LICENSE
+├── LICENSE-MIT
 └── .gitignore
 ```
 
@@ -67,8 +68,17 @@ The application processes JSON locally in your browser. Your input is not upload
 
 ## Contributing
 
-Suggestions, bug reports and pull requests are welcome. For larger changes, open an issue first to discuss the proposed feature.
+Bug reports and feature suggestions are welcome through GitHub Issues. Code changes, modified versions and derivative works are not permitted under the current licence unless SimBizz grants prior written permission.
 
 ## License
 
-Released under the MIT License. See [LICENSE](LICENSE).
+The current version is provided under the **SimBizz Restricted Use License (SRUL) 1.0**. Everyone may use, run and share an unmodified copy, including for personal, educational, organisational and commercial purposes, subject to the licence terms.
+
+Modification, adaptation, derivative versions, removal of SimBizz branding and claims of ownership are not permitted without prior written permission from SimBizz.
+
+- Current licence: [SimBizz Restricted Use License (SRUL 1.0)](LICENSE)
+- Earlier licence: [MIT License for previously distributed versions](LICENSE-MIT)
+
+**Important transition notice:** Earlier versions were publicly distributed under MIT. The change to SRUL does not revoke rights already granted under MIT for those earlier copies or versions. The preserved `LICENSE-MIT` file records those earlier terms. See the current licence for the terms applying to versions expressly distributed under SRUL 1.0.
+
+This is a source-available project with restrictions; it is not an open-source licence because it does not allow modifications.
