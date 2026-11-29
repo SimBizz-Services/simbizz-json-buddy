@@ -56,7 +56,11 @@ SimBizz JSON Buddy does not send your JSON to a server. The application has no a
 
 ## About SimBizz
 
-SimBizz is the owner and maintainer of SimBizz JSON Buddy.
+SimBizz develops and maintains practical digital tools and applications. SimBizz JSON Buddy is part of this collection: a straightforward browser-based utility that helps people format, validate and minify JSON without installing software or sending data to an external service.
+
+The application processes JSON locally in your browser. Your input is not uploaded to SimBizz or any external server.
+
+**SimBizz-Services owns and maintains this project.**
 
 - GitHub organization: https://github.com/SimBizz-Services
 - Repository: https://github.com/SimBizz-Services/simbizz-json-buddy
