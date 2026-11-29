@@ -1,8 +1,10 @@
-# JSON Buddy
+# SimBizz JSON Buddy
 
-A lightweight, beginner-friendly JSON formatter, validator and minifier. JSON Buddy runs entirely in your browser using plain HTML, CSS and JavaScript. It has no dependencies, build step, server or account requirement.
+A lightweight, beginner-friendly JSON formatter, validator and minifier. **SimBizz JSON Buddy** runs entirely in your browser using plain HTML, CSS and JavaScript. It has no dependencies, build step, server or account requirement.
 
-**GitHub Pages URL (after enabling Pages):** https://razorjetinz.github.io/json-buddy/
+**Live application:** https://simbizz-services.github.io/simbizz-json-buddy/
+
+**Project owner:** [SimBizz-Services](https://github.com/SimBizz-Services)
 
 ## Features
 
@@ -32,16 +34,16 @@ There is no installation or build command.
 3. Select branch **main** and folder **/(root)**.
 4. Save the settings.
 
-GitHub Pages will publish the app at:
+GitHub Pages publishes the app at:
 
-https://razorjetinz.github.io/json-buddy/
+https://simbizz-services.github.io/simbizz-json-buddy/
 
-The first deployment may take a few minutes. Check **Settings → Pages** for the deployment status.
+Check **Settings → Pages** for the deployment status.
 
 ## Project structure
 
 ```text
-json-buddy/
+simbizz-json-buddy/
 ├── index.html
 ├── README.md
 ├── LICENSE
@@ -50,7 +52,14 @@ json-buddy/
 
 ## Privacy
 
-JSON Buddy does not send your JSON to a server. The application has no analytics, tracking, external scripts or network API calls. Your data remains in the browser unless you choose to download or copy it.
+SimBizz JSON Buddy does not send your JSON to a server. The application has no analytics, tracking, external scripts or network API calls. Your data remains in the browser unless you choose to download or copy it.
+
+## About SimBizz
+
+SimBizz is the owner and maintainer of SimBizz JSON Buddy.
+
+- GitHub organization: https://github.com/SimBizz-Services
+- Repository: https://github.com/SimBizz-Services/simbizz-json-buddy
 
 ## Contributing
 
