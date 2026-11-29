@@ -47,7 +47,6 @@ simbizz-json-buddy/
 ├── index.html
 ├── README.md
 ├── LICENSE
-├── LICENSE-MIT
 └── .gitignore
 ```
 
@@ -76,9 +75,6 @@ The current version is provided under the **SimBizz Restricted Use License (SRUL
 
 Modification, adaptation, derivative versions, removal of SimBizz branding and claims of ownership are not permitted without prior written permission from SimBizz.
 
-- Current licence: [SimBizz Restricted Use License (SRUL 1.0)](LICENSE)
-- Earlier licence: [MIT License for previously distributed versions](LICENSE-MIT)
+See [LICENSE](LICENSE) for the complete terms.
 
-**Important transition notice:** Earlier versions were publicly distributed under MIT. The change to SRUL does not revoke rights already granted under MIT for those earlier copies or versions. The preserved `LICENSE-MIT` file records those earlier terms. See the current licence for the terms applying to versions expressly distributed under SRUL 1.0.
-
-This is a source-available project with restrictions; it is not an open-source licence because it does not allow modifications.
+This is a source-available project with restrictions; it is not an open-source licence because it does not allow modifications. The current licence applies to versions expressly distributed under SRUL 1.0 and does not revoke permissions already granted for previously distributed copies or versions.
